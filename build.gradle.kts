@@ -25,7 +25,7 @@ labyMod {
     addonInfo {
         namespace = "chatvault"
         displayName = "ChatVault"
-        author = "MrMetasploit"
+        author = "pxsl"
         description = "Saves multiplayer chat to text files and makes it searchable."
         minecraftVersion = "*"
         version = rootProject.version.toString()

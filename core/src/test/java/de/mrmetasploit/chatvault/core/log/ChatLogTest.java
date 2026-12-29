@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import java.io.IOException;
+import java.nio.file.DirectoryStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.LocalDateTime;
@@ -115,8 +116,10 @@ class ChatLogTest {
       assertTrue(Files.isRegularFile(resolved.resolve("2026-12-29.txt")), server);
     }
 
-    try (var entries = Files.list(this.directory)) {
-      assertEquals(1, entries.count());
+    try (DirectoryStream<Path> entries = Files.newDirectoryStream(this.directory)) {
+      for (Path entry : entries) {
+        assertEquals(this.directory.resolve("logs"), entry);
+      }
     }
     assertEquals("play.example.net", ChatLog.folderName("Play.Example.NET."));
   }

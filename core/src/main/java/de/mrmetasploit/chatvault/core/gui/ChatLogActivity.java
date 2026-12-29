@@ -152,6 +152,9 @@ public class ChatLogActivity extends Activity {
     });
   }
 
+  /**
+   * Turns the legacy color codes from the text files back into a component.
+   */
   private ComponentWidget createLine(int index) {
     ComponentWidget line = ComponentWidget.component(
         LegacyComponentSerializer.legacySection().deserialize(this.lines.get(index)));

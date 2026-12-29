@@ -10,8 +10,8 @@ import net.labymod.api.client.component.format.Style.Merge.Strategy;
 import net.labymod.api.client.component.serializer.legacy.LegacyComponentSerializer;
 
 /**
- * Writes a component with color codes. LabyMod's own serializer lets colors run into the following
- * uncolored text.
+ * Writes a component with legacy color codes, the only way to keep colors in a plain text file.
+ * LabyMod's own serializer lets colors run into the following uncolored text.
  */
 class ColorCodeWriter implements FlattenerListener {
 

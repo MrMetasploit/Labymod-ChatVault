@@ -20,6 +20,9 @@ import org.jetbrains.annotations.Nullable;
 public class ChatLog {
 
   private static final DateTimeFormatter TIME_FORMAT = DateTimeFormatter.ofPattern("HH:mm:ss");
+  /**
+   * Legacy color codes are part of the file format if the user saves colors.
+   */
   private static final Pattern COLOR_CODE = Pattern.compile("§.");
   private static final String EXTENSION = ".txt";
 
