@@ -73,6 +73,23 @@ class ChatLogTest {
   }
 
   @Test
+  void savesMessagesWithBrokenEmojis() throws IOException {
+    this.chatLog.append("example.net", DAY_TWO, "nice \uD83D build");
+
+    assertEquals(List.of("[00:00:01] nice ? build"),
+        this.chatLog.search("example.net", "2026-12-29", "", 10));
+  }
+
+  @Test
+  void searchIgnoresCaseOfTurkishLetters() throws IOException {
+    this.chatLog.append("example.net", DAY_TWO, "\u0130STANBUL");
+    this.chatLog.append("example.net", DAY_TWO, "\u0131\u015f\u0131k");
+
+    assertEquals(1, this.chatLog.search("example.net", "2026-12-29", "istanbul", 10).size());
+    assertEquals(1, this.chatLog.search("example.net", "2026-12-29", "I\u015eIK", 10).size());
+  }
+
+  @Test
   void createsMissingFolder() throws IOException {
     Path folder = this.chatLog.folder("example.net");
 

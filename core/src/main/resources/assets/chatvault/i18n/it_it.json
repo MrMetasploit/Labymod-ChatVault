@@ -14,8 +14,7 @@
       },
       "chatLog": {
         "name": "Cronologia chat",
-        "description": "Sfoglia e cerca nelle chat salvate",
-        "text": "Apri"
+        "description": "Sfoglia e cerca nelle chat salvate"
       }
     },
     "gui": {

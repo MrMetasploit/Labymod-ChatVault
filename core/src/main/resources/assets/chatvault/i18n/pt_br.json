@@ -14,8 +14,7 @@
       },
       "chatLog": {
         "name": "Histórico do chat",
-        "description": "Ver e pesquisar chats salvos",
-        "text": "Abrir"
+        "description": "Ver e pesquisar chats salvos"
       }
     },
     "gui": {

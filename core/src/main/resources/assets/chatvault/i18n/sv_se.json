@@ -14,8 +14,7 @@
       },
       "chatLog": {
         "name": "Chatthistorik",
-        "description": "Visa och sök i sparade chattar",
-        "text": "Öppna"
+        "description": "Visa och sök i sparade chattar"
       }
     },
     "gui": {

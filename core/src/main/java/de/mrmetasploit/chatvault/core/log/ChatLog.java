@@ -46,7 +46,9 @@ public class ChatLog {
 
     Path file = this.file(server, time.toLocalDate().toString());
     Files.createDirectories(file.getParent());
-    Files.writeString(file, builder, StandardOpenOption.CREATE, StandardOpenOption.APPEND);
+    // Files.writeString would reject messages with broken surrogate pairs
+    Files.write(file, builder.toString().getBytes(StandardCharsets.UTF_8),
+        StandardOpenOption.CREATE, StandardOpenOption.APPEND);
   }
 
   public List<String> servers() throws IOException {
@@ -108,14 +110,15 @@ public class ChatLog {
 
   private List<String> matches(String server, String day, String query, String prefix)
       throws IOException {
-    String lowerQuery = query.toLowerCase(Locale.ROOT);
+    Pattern pattern = Pattern.compile(
+        query, Pattern.LITERAL | Pattern.CASE_INSENSITIVE | Pattern.UNICODE_CASE);
     List<String> matches = new ArrayList<>();
     // Files.newBufferedReader would fail on malformed input
     try (BufferedReader reader = new BufferedReader(new InputStreamReader(
         Files.newInputStream(this.file(server, day)), StandardCharsets.UTF_8))) {
       String line;
       while ((line = reader.readLine()) != null) {
-        if (stripColors(line).toLowerCase(Locale.ROOT).contains(lowerQuery)) {
+        if (pattern.matcher(stripColors(line)).find()) {
           matches.add(prefix + line);
         }
       }

@@ -142,7 +142,7 @@ public class ChatLogActivity extends Activity {
 
   private void openFolder() {
     String server = this.server;
-    this.addon.executor().execute(() -> {
+    this.addon.searchExecutor().execute(() -> {
       try {
         String folder = this.addon.chatLog().folder(server).toString();
         this.labyAPI.minecraft().chatExecutor().openFile(folder);
@@ -184,7 +184,7 @@ public class ChatLogActivity extends Activity {
     String server = this.server;
     String day = this.day;
     String query = this.query.trim();
-    this.addon.executor().execute(() -> {
+    this.addon.searchExecutor().execute(() -> {
       if (id != this.searchId) {
         return;
       }

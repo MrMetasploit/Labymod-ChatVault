@@ -14,8 +14,7 @@
       },
       "chatLog": {
         "name": "Chat-historia",
-        "description": "Selaa tallennettuja chatteja ja hae niistä",
-        "text": "Avaa"
+        "description": "Selaa tallennettuja chatteja ja hae niistä"
       }
     },
     "gui": {

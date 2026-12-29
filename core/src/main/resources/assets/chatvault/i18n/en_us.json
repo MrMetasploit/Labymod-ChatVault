@@ -14,8 +14,7 @@
       },
       "chatLog": {
         "name": "Chat log",
-        "description": "Browse and search saved chats",
-        "text": "Open"
+        "description": "Browse and search saved chats"
       }
     },
     "gui": {

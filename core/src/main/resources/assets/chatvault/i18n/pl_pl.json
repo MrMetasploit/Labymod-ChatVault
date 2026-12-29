@@ -14,8 +14,7 @@
       },
       "chatLog": {
         "name": "Historia czatu",
-        "description": "Przeglądaj i przeszukuj zapisane czaty",
-        "text": "Otwórz"
+        "description": "Przeglądaj i przeszukuj zapisane czaty"
       }
     },
     "gui": {

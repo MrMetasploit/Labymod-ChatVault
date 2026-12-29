@@ -14,8 +14,7 @@
       },
       "chatLog": {
         "name": "Chatverlauf",
-        "description": "Gespeicherte Chats ansehen und durchsuchen",
-        "text": "Öffnen"
+        "description": "Gespeicherte Chats ansehen und durchsuchen"
       }
     },
     "gui": {

@@ -14,8 +14,7 @@
       },
       "chatLog": {
         "name": "Sohbet geçmişi",
-        "description": "Kayıtlı sohbetlere göz at ve içlerinde ara",
-        "text": "Aç"
+        "description": "Kayıtlı sohbetlere göz at ve içlerinde ara"
       }
     },
     "gui": {

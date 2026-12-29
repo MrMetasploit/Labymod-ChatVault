@@ -14,8 +14,7 @@
       },
       "chatLog": {
         "name": "Historique du chat",
-        "description": "Parcourir et rechercher les chats enregistrés",
-        "text": "Ouvrir"
+        "description": "Parcourir et rechercher les chats enregistrés"
       }
     },
     "gui": {

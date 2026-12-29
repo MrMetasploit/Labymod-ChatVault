@@ -14,8 +14,7 @@
       },
       "chatLog": {
         "name": "Chatgeschiedenis",
-        "description": "Opgeslagen chats bekijken en doorzoeken",
-        "text": "Openen"
+        "description": "Opgeslagen chats bekijken en doorzoeken"
       }
     },
     "gui": {

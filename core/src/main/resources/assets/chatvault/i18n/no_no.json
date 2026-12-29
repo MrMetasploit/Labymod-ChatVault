@@ -14,8 +14,7 @@
       },
       "chatLog": {
         "name": "Chatlogg",
-        "description": "Se og søk i lagrede chatter",
-        "text": "Åpne"
+        "description": "Se og søk i lagrede chatter"
       }
     },
     "gui": {

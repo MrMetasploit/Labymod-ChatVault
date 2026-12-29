@@ -20,12 +20,9 @@ public class ChatVaultAddon extends LabyAddon<ChatVaultConfiguration> {
   // The launcher uses a separate game directory per instance, only labymod-neo is shared
   private final ChatLog chatLog = new ChatLog(
       Constants.Files.LABYMOD_DIRECTORY.resolve("chatvault"));
-  // Single thread to keep messages in order
-  private final ExecutorService executor = Executors.newSingleThreadExecutor(runnable -> {
-    Thread thread = new Thread(runnable, "ChatVault");
-    thread.setDaemon(true);
-    return thread;
-  });
+  // Single thread to keep messages in order, separate from searches as those can take seconds
+  private final ExecutorService saveExecutor = createExecutor("ChatVault Save");
+  private final ExecutorService searchExecutor = createExecutor("ChatVault Search");
 
   public ChatVaultAddon() {
     instance = this;
@@ -44,7 +41,7 @@ public class ChatVaultAddon extends LabyAddon<ChatVaultConfiguration> {
 
   public void save(String server, String message) {
     LocalDateTime time = LocalDateTime.now();
-    this.executor.execute(() -> {
+    this.saveExecutor.execute(() -> {
       try {
         this.chatLog.append(server, time, message);
       } catch (IOException exception) {
@@ -65,11 +62,19 @@ public class ChatVaultAddon extends LabyAddon<ChatVaultConfiguration> {
     return this.chatLog;
   }
 
-  public ExecutorService executor() {
-    return this.executor;
+  public ExecutorService searchExecutor() {
+    return this.searchExecutor;
   }
 
   public static ChatVaultAddon get() {
     return instance;
+  }
+
+  private static ExecutorService createExecutor(String name) {
+    return Executors.newSingleThreadExecutor(runnable -> {
+      Thread thread = new Thread(runnable, name);
+      thread.setDaemon(true);
+      return thread;
+    });
   }
 }
