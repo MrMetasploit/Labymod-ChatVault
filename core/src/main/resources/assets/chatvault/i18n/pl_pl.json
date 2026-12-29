@@ -1,0 +1,31 @@
+{
+  "chatvault": {
+    "settings": {
+      "enabled": {
+        "name": "Włączone"
+      },
+      "saveChat": {
+        "name": "Zapisuj czat",
+        "description": "Zapisuje czat z trybu wieloosobowego w .minecraft/labymod-neo/chatvault. Obejmuje to wiadomości prywatne."
+      },
+      "saveColors": {
+        "name": "Zapisuj kolory",
+        "description": "Pokazuje nowe wiadomości w historii czatu w kolorze. Pliki tekstowe zawierają wtedy kody kolorów."
+      },
+      "chatLog": {
+        "name": "Historia czatu",
+        "description": "Przeglądaj i przeszukuj zapisane czaty",
+        "text": "Otwórz"
+      }
+    },
+    "gui": {
+      "search": "Szukaj...",
+      "openFolder": "Otwórz folder",
+      "allDays": "Wszystkie dni",
+      "empty": "Brak zapisanego czatu",
+      "emptyDescription": "Włącz „Zapisuj czat” w ustawieniach i dołącz do serwera.",
+      "noResults": "Nie znaleziono wiadomości",
+      "error": "Nie udało się odczytać historii czatu"
+    }
+  }
+}

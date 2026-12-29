@@ -1,0 +1,31 @@
+{
+  "chatvault": {
+    "settings": {
+      "enabled": {
+        "name": "Käytössä"
+      },
+      "saveChat": {
+        "name": "Tallenna chat",
+        "description": "Tallentaa moninpelin chatin kansioon .minecraft/labymod-neo/chatvault. Myös yksityisviestit tallennetaan."
+      },
+      "saveColors": {
+        "name": "Tallenna värit",
+        "description": "Näyttää uudet viestit väreissä chat-historiassa. Tekstitiedostot sisältävät tällöin värikoodeja."
+      },
+      "chatLog": {
+        "name": "Chat-historia",
+        "description": "Selaa tallennettuja chatteja ja hae niistä",
+        "text": "Avaa"
+      }
+    },
+    "gui": {
+      "search": "Hae...",
+      "openFolder": "Avaa kansio",
+      "allDays": "Kaikki päivät",
+      "empty": "Ei vielä tallennettua chattia",
+      "emptyDescription": "Ota ”Tallenna chat” käyttöön asetuksissa ja liity palvelimelle.",
+      "noResults": "Viestejä ei löytynyt",
+      "error": "Chat-historiaa ei voitu lukea"
+    }
+  }
+}

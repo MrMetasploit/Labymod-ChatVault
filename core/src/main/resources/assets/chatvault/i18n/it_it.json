@@ -1,0 +1,31 @@
+{
+  "chatvault": {
+    "settings": {
+      "enabled": {
+        "name": "Attivato"
+      },
+      "saveChat": {
+        "name": "Salva chat",
+        "description": "Salva la chat multigiocatore in .minecraft/labymod-neo/chatvault. Sono inclusi i messaggi privati."
+      },
+      "saveColors": {
+        "name": "Salva colori",
+        "description": "Mostra i nuovi messaggi a colori nella cronologia. I file di testo conterranno i codici colore."
+      },
+      "chatLog": {
+        "name": "Cronologia chat",
+        "description": "Sfoglia e cerca nelle chat salvate",
+        "text": "Apri"
+      }
+    },
+    "gui": {
+      "search": "Cerca...",
+      "openFolder": "Apri cartella",
+      "allDays": "Tutti i giorni",
+      "empty": "Nessuna chat salvata",
+      "emptyDescription": "Attiva \"Salva chat\" nelle impostazioni ed entra in un server.",
+      "noResults": "Nessun messaggio trovato",
+      "error": "Impossibile leggere la cronologia della chat"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "chatvault": {
+    "settings": {
+      "enabled": {
+        "name": "Etkin"
+      },
+      "saveChat": {
+        "name": "Sohbeti kaydet",
+        "description": "Çok oyunculu sohbeti .minecraft/labymod-neo/chatvault klasörüne kaydeder. Özel mesajlar da dahildir."
+      },
+      "saveColors": {
+        "name": "Renkleri kaydet",
+        "description": "Yeni mesajları sohbet geçmişinde renkli gösterir. Metin dosyaları bu durumda renk kodları içerir."
+      },
+      "chatLog": {
+        "name": "Sohbet geçmişi",
+        "description": "Kayıtlı sohbetlere göz at ve içlerinde ara",
+        "text": "Aç"
+      }
+    },
+    "gui": {
+      "search": "Ara...",
+      "openFolder": "Klasörü aç",
+      "allDays": "Tüm günler",
+      "empty": "Henüz kayıtlı sohbet yok",
+      "emptyDescription": "Ayarlardan \"Sohbeti kaydet\" seçeneğini aç ve bir sunucuya katıl.",
+      "noResults": "Mesaj bulunamadı",
+      "error": "Sohbet geçmişi okunamadı"
+    }
+  }
+}

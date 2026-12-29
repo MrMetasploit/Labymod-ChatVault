@@ -1,0 +1,31 @@
+{
+  "chatvault": {
+    "settings": {
+      "enabled": {
+        "name": "Enabled"
+      },
+      "saveChat": {
+        "name": "Save chat",
+        "description": "Saves the multiplayer chat to .minecraft/labymod-neo/chatvault. Private messages are included."
+      },
+      "saveColors": {
+        "name": "Save colors",
+        "description": "Shows new messages in color in the chat log. The text files then contain color codes."
+      },
+      "chatLog": {
+        "name": "Chat log",
+        "description": "Browse and search saved chats",
+        "text": "Open"
+      }
+    },
+    "gui": {
+      "search": "Search...",
+      "openFolder": "Open folder",
+      "allDays": "All days",
+      "empty": "No saved chat yet",
+      "emptyDescription": "Turn on \"Save chat\" in the settings and join a server.",
+      "noResults": "No messages found",
+      "error": "The chat log could not be read"
+    }
+  }
+}

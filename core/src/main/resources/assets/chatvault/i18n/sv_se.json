@@ -1,0 +1,31 @@
+{
+  "chatvault": {
+    "settings": {
+      "enabled": {
+        "name": "Aktiverad"
+      },
+      "saveChat": {
+        "name": "Spara chatt",
+        "description": "Sparar flerspelarchatten i .minecraft/labymod-neo/chatvault. Privata meddelanden ingår."
+      },
+      "saveColors": {
+        "name": "Spara färger",
+        "description": "Visar nya meddelanden i färg i chatthistoriken. Textfilerna innehåller då färgkoder."
+      },
+      "chatLog": {
+        "name": "Chatthistorik",
+        "description": "Visa och sök i sparade chattar",
+        "text": "Öppna"
+      }
+    },
+    "gui": {
+      "search": "Sök...",
+      "openFolder": "Öppna mapp",
+      "allDays": "Alla dagar",
+      "empty": "Ingen sparad chatt ännu",
+      "emptyDescription": "Slå på ”Spara chatt” i inställningarna och gå in på en server.",
+      "noResults": "Inga meddelanden hittades",
+      "error": "Chatthistoriken kunde inte läsas"
+    }
+  }
+}

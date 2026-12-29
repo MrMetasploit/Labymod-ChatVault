@@ -1,0 +1,31 @@
+{
+  "chatvault": {
+    "settings": {
+      "enabled": {
+        "name": "Ingeschakeld"
+      },
+      "saveChat": {
+        "name": "Chat opslaan",
+        "description": "Slaat de multiplayerchat op in .minecraft/labymod-neo/chatvault. Privéberichten worden ook opgeslagen."
+      },
+      "saveColors": {
+        "name": "Kleuren opslaan",
+        "description": "Toont nieuwe berichten in kleur in de chatgeschiedenis. De tekstbestanden bevatten dan kleurcodes."
+      },
+      "chatLog": {
+        "name": "Chatgeschiedenis",
+        "description": "Opgeslagen chats bekijken en doorzoeken",
+        "text": "Openen"
+      }
+    },
+    "gui": {
+      "search": "Zoeken...",
+      "openFolder": "Map openen",
+      "allDays": "Alle dagen",
+      "empty": "Nog geen chat opgeslagen",
+      "emptyDescription": "Schakel \"Chat opslaan\" in bij de instellingen en ga naar een server.",
+      "noResults": "Geen berichten gevonden",
+      "error": "De chatgeschiedenis kon niet worden gelezen"
+    }
+  }
+}

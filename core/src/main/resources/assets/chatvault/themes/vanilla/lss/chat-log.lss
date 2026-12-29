@@ -1,0 +1,48 @@
+.container {
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  orientation: vertical;
+  space-between-entries: 5;
+}
+
+.header {
+  width: 100%;
+  height: 20;
+  orientation: horizontal;
+  space-between-entries: 5;
+
+  .server {
+    width: 130;
+    height: 20;
+  }
+
+  .day {
+    width: 90;
+    height: 20;
+  }
+
+  .search {
+    height: 20;
+  }
+
+  .folder {
+    width: 20;
+    height: 20;
+  }
+}
+
+.lines {
+  width: 100%;
+  height: fit-content;
+  tiles-per-line: 1;
+  tile-height: 10;
+  space-between-entries: 0;
+}
+
+.line {
+  width: 100%;
+  overflow-strategy: clip;
+  max-lines: 1;
+}

@@ -1,0 +1,31 @@
+{
+  "chatvault": {
+    "settings": {
+      "enabled": {
+        "name": "Aktiveret"
+      },
+      "saveChat": {
+        "name": "Gem chat",
+        "description": "Gemmer multiplayerchatten i .minecraft/labymod-neo/chatvault. Private beskeder er inkluderet."
+      },
+      "saveColors": {
+        "name": "Gem farver",
+        "description": "Viser nye beskeder i farver i chathistorikken. Tekstfilerne indeholder så farvekoder."
+      },
+      "chatLog": {
+        "name": "Chathistorik",
+        "description": "Se og søg i gemte chats",
+        "text": "Åbn"
+      }
+    },
+    "gui": {
+      "search": "Søg...",
+      "openFolder": "Åbn mappe",
+      "allDays": "Alle dage",
+      "empty": "Ingen gemt chat endnu",
+      "emptyDescription": "Slå \"Gem chat\" til i indstillingerne, og gå ind på en server.",
+      "noResults": "Ingen beskeder fundet",
+      "error": "Chathistorikken kunne ikke læses"
+    }
+  }
+}
